@@ -7,13 +7,13 @@ Currently, only vector and dictionary containers are implemented.
 
 ### Pages
 
-General overview
+[General overview](https://github.com/gmocornejos/gdasc/wiki/General-overview)
 
 [Vector container](https://github.com/gmocornejos/gdasc/wiki/Vector-container)
 
 [Dictionary container](https://github.com/gmocornejos/gdasc/wiki/Dictionary-container)
 
-Thread-safeness
+[Thread-safeness](https://github.com/gmocornejos/gdasc/wiki/Thread-safeness)
 
 ### Quick start-up
 
