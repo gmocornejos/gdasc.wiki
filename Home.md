@@ -5,7 +5,7 @@ GDASC stands for generic data structures in C. It provides simple, thread-save, 
 Currently, only vector and dictionary containers are implemented. 
 
 
-### Quick star-up
+### Quick start-up
 
 First, you need to include the corresponding header:
 
@@ -46,6 +46,7 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
             fibonacci->append(fibonacci, fibonacci->index(fibonacci, i-1, cmp_int) 
                                          + fibonacci->index(fibonacci, i-2, cmp_int));
 
+        // Print all elements of the vector container
         for(vec_int_itr i = fibonacci->begin; i != fibonacci->end; ++i)
             printf("%d ", *i);
         printf("\n");
