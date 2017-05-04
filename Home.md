@@ -30,7 +30,7 @@ In your header file, you must declare a new type of container, this will expand 
 
 The second argument in `VECTOR_DECLARE` is the class name, commonly naming vec_[type] is a good idea. This class has a **global scope**.
 
-Somewhere in your code, you must generate the type-safe code for manipulating the container:
+Somewhere in your code files (not header files!), you must generate the type-safe code for manipulating the container:
 
     VECTOR_GEN_CODE(int, vec_int)
 
