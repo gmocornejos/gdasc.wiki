@@ -67,9 +67,9 @@ Parameters:
 Return:
 * Pointer to the new vector
 
+***
 `int count ([name] * self, [type] element, int (*cmp)([type], [type]))`
 
-***
 Counts the number of appearances of element in vector
 
 Parameters:
