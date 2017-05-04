@@ -39,6 +39,7 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
     // code.c
     #include <stdio.h>
     #include "header.c"
+
     VECTOR_GEN_CODE(int, vec_int)
     
     // this function compares two ints, it is necessary to find an element contained in vector. 
