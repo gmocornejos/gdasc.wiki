@@ -5,6 +5,13 @@ GDASC stands for generic data structures in C programming language. It provides 
 Currently, only vector and dictionary containers are implemented. 
 
 
+### Pages
+
+General overview
+Vector container
+Dictionary container
+Thread-safeness
+
 ### Quick start-up
 
 First, you need to include the corresponding header:
