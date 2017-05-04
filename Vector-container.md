@@ -59,7 +59,7 @@ Return:
 ***
 `[name] * copy ([name] * self)`
 
-Returns a copy of the vector, including its elements
+Returns a copy of the vector
 
 Parameters:
 * [name] * self, a pointer to itself
