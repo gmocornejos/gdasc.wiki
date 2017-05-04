@@ -19,12 +19,12 @@ Currently, only vector and dictionary containers are implemented.
 
 First, you need to include the corresponding header:
 
-    #include "../vector.h"
+    #include "../gdasc_vector.h"
 
 In your header file, you must declare a new type of container, this will expand a new container class:
 
     // header.c
-    #include "../vector.h"
+    #include "../gdasc_vector.h"
     
     VECTOR_DECLARE(int, vec_int)
 
