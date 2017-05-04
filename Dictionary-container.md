@@ -106,7 +106,7 @@ Return:
 * Pointer to new dictionary
 
 ***
-`[entry] * update ([name] * self, [name] * other);
+`[entry] * update ([name] * self, [name] * other)`
 
 Updates value of entries from other dictionary, if other contains an entry that is not present in self, a new entry is created. 
 
