@@ -1,6 +1,6 @@
 # Introduction
 
-GDASC stands for generic data structures in C. It provides simple, thread-save, data structures with the full type-cheking of ANSI 1999 standard of the C programming language.
+GDASC stands for generic data structures in C programming language. It provides simple, thread-safe, data structures with the full type-cheking of ANSI C 1999 standard.
 
 Currently, only vector and dictionary containers are implemented. 
 
@@ -9,12 +9,12 @@ Currently, only vector and dictionary containers are implemented.
 
 First, you need to include the corresponding header:
 
-    #include "./gdasc/vector.h"
+    #include "../vector.h"
 
-In your header file, you must declare a new type of container, this will expand a new type save container class:
+In your header file, you must declare a new type of container, this will expand a new container class:
 
     // header.c
-    #include "./gdasc/vector.h"
+    #include "../vector.h"
     
     VECTOR_DECLARE(int, vec_int)
 
@@ -31,14 +31,14 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
     #include "header.c"
     VECTOR_GEN_CODE(int, vec_int)
     
-    // this function compares two ints, it is necessary to find an element contained by the vector. 
+    // this function compares two ints, it is necessary to find an element contained in vector. 
     int cmp_int(int a, int b){
         return a - b;
     }
 
     int main(int argc, char * argv[]){
         vec_int fibonacci = vec_int_class.constructor();
-        fibonacci->append(fibonacci, 1);
+        fibonacci->append(fibonacci, 0);
         fibonacci->append(fibonacci, 1);
        
         for(int i = 2; i < 100, ++i)
@@ -46,7 +46,7 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
             fibonacci->append(fibonacci, fibonacci->index(fibonacci, i-1, cmp_int) 
                                          + fibonacci->index(fibonacci, i-2, cmp_int));
 
-        // Print all elements of the vector container
+        // Print all elements in fibonacci vector container
         for(vec_int_itr i = fibonacci->begin; i != fibonacci->end; ++i)
             printf("%d ", *i);
         printf("\n");
