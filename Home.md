@@ -11,7 +11,7 @@ General overview
 
 [Vector container](https://github.com/gmocornejos/gdasc/wiki/Vector-container)
 
-Dictionary container
+[Dictionary container](https://github.com/gmocornejos/gdasc/wiki/Dictionary-container)
 
 Thread-safeness
 
