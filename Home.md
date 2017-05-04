@@ -41,11 +41,6 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
     #include "header.c"
 
     VECTOR_GEN_CODE(int, vec_int)
-    
-    // this function compares two ints, it is necessary to find an element contained in vector. 
-    int cmp_int(int a, int b){
-        return a - b;
-    }
 
     int main(int argc, char * argv[]){
         vec_int fibonacci = vec_int_class.constructor();
@@ -53,9 +48,8 @@ Arguments of `VECTOR_DECLARE` and `VECTOR_GEN_CODE` must be the same. Now you ca
         fibonacci->append(fibonacci, 1);
        
         for(int i = 2; i < 100, ++i)
-            // Add elements at index i-1 and i-2, append result
-            fibonacci->append(fibonacci, fibonacci->index(fibonacci, i-1, cmp_int) 
-                                         + fibonacci->index(fibonacci, i-2, cmp_int));
+            // Add elements at position i-1 and i-2, append result
+            fibonacci->append(fibonacci, fibonacci->begin[i-2] + fibonacci->begin[i-1]);
 
         // Print all elements in fibonacci vector container
         for(vec_int_itr i = fibonacci->begin; i != fibonacci->end; ++i)
