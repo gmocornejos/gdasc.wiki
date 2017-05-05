@@ -4,7 +4,6 @@
 
 | Attribute                 | Description                                                    |
 |---------------------------|----------------------------------------------------------------|
-| pthread_mutex_t mutex     | Lock to control access                                         |
 | size_t length             | Number of entries in dictionary                                |
 | [entry] * begin           | Pointer to first entry in dictionary                           |
 | [entry] * end             | Pointer to the next available entry                            |
@@ -116,6 +115,28 @@ Parameters:
 
 Returns:
 * A pointer to first entry in self
+
+***
+`void protect ([name] * self)`
+
+Protects vector from being manipulated by other threads. 
+
+Parameters:
+* [name] * self, a pointer to self
+
+Return:
+* None
+
+***
+`void release ([name] * self)`
+
+Release vector, so it can be manipulated by other thread. 
+
+Parameters:
+* [name] * self, a pointer to self
+
+Return:
+* None
 
 ***
 `void destroy ([name] * self)`
