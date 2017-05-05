@@ -4,7 +4,6 @@
 
 | Attribute             | Description                                      |
 |-----------------------|--------------------------------------------------|
-| pthread_mutex_t mutex | Lock to control access                           |
 | size_t length         | Number of elements in vector                     |
 | [type] * begin        | Pointer to the first element in vector           |
 | [type] * end          | Pointer to the next available position in vector |
@@ -127,6 +126,28 @@ Parameters:
 
 Return:
 * Pointer to first element in vector, returning NULL signals a fatal error
+
+***
+`void protect ([name] * self)`
+
+Protects vector from being manipulated by other threads. 
+
+Parameters:
+* [name] * self, a pointer to self
+
+Return:
+* None
+
+***
+`void release ([name] * self)`
+
+Release vector, so it can be manipulated by other thread. 
+
+Parameters:
+* [name] * self, a pointer to self
+
+Return:
+* None
 
 ***
 `void destroy ([name] * self)`
